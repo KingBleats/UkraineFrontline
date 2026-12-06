@@ -1,0 +1,44 @@
+GenericEntity {
+ ID "6100000000000001"
+ components {
+  RplComponent "{6100000000000002}" {
+  }
+ }
+ coords 0 0 0
+ {
+  GenericEntity Socket_Objective {
+   ID "6100000000000010"
+   coords 0 0 0
+  }
+  GenericEntity Socket_Bunker_01 {
+   ID "6100000000000011"
+   coords 8.5 0 6.0
+   angles 0 -45 0
+  }
+  GenericEntity Socket_Bunker_02 {
+   ID "6100000000000012"
+   coords -9.0 0 -5.5
+   angles 0 135 0
+  }
+  GenericEntity Socket_Wall_01 {
+   ID "6100000000000013"
+   coords 0 0 11.0
+   angles 0 0 0
+  }
+  GenericEntity Socket_Wall_02 {
+   ID "6100000000000014"
+   coords 11.0 0 0
+   angles 0 90 0
+  }
+  GenericEntity Socket_Wall_03 {
+   ID "6100000000000015"
+   coords -11.0 0 0
+   angles 0 -90 0
+  }
+  GenericEntity Socket_Turret_01 {
+   ID "6100000000000016"
+   coords 5.5 0 -8.5
+   angles 0 160 0
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+  "maxPlayers": 128,
+  "maxConcurrentSites": 5,
+  "maxTotalFIAAI": 48,
+  "harassmentIntervalSec": 50.0,
+  "uavSpotRadiusMeters": 1150.0,
+  "ewJammerRadiusMeters": 850.0,
+  "siteMaintenanceIntervalSec": 35.0,
+  "corpseCleanupDelaySec": 240.0,
+  "hardcoreSettings": {
+    "forceFirstPerson": true,
+    "enableKillZoneWarnings": true,
+    "supplyRewardMultiplier": 1.25
+  },
+  "sites": [
+    {
+      "siteName": "FIA Treeline Strongpoint (Posadka)",
+      "siteType": "FIA_TREELINE_STRONGPOINT",
+      "requireTreelineCover": true,
+      "maxSlopeDeg": 15.0,
+      "supplyReward": 600,
+      "anchorComposition": "{6A8F4C219D3B5E20}Prefabs/Compositions/Ukraine_Posadka_Anchor.et",
+      "targetObjectPrefab": "{2B28A309673B4236}Prefabs/Props/Military/Comms/FieldRadio_01/FieldRadio_01_base.et",
+      "defenderGroups": [
+        "{E552DABF3636C0AD}Prefabs/Groups/INDFOR/FIA/Group_FIA_RifleSquad.et",
+        "{2E9C926470241A6D}Prefabs/Groups/INDFOR/FIA/Group_FIA_FireTeam.et"
+      ]
+    },
+    {
+      "siteName": "UAV & FPV Pilot Nest",
+      "siteType": "UAV_PILOT_NEST",
+      "requireTreelineCover": true,
+      "maxSlopeDeg": 12.0,
+      "supplyReward": 850,
+      "anchorComposition": "{6A8F4C219D3B5E20}Prefabs/Compositions/Ukraine_Posadka_Anchor.et",
+      "targetObjectPrefab": "{2B28A309673B4236}Prefabs/Props/Military/Comms/FieldRadio_01/FieldRadio_01_base.et",
+      "defenderGroups": [
+        "{6307F42403E9B81A}Prefabs/Groups/INDFOR/FIA/Group_FIA_ReconTeam.et"
+      ]
+    },
+    {
+      "siteName": "EW Comms Jammer Station",
+      "siteType": "EW_JAMMER_STATION",
+      "requireTreelineCover": false,
+      "maxSlopeDeg": 18.0,
+      "supplyReward": 900,
+      "anchorComposition": "{6A8F4C219D3B5E20}Prefabs/Compositions/Ukraine_Posadka_Anchor.et",
+      "targetObjectPrefab": "{2B28A309673B4236}Prefabs/Props/Military/Comms/FieldRadio_01/FieldRadio_01_base.et",
+      "defenderGroups": [
+        "{2E9C926470241A6D}Prefabs/Groups/INDFOR/FIA/Group_FIA_FireTeam.et"
+      ]
+    },
+    {
+      "siteName": "Hidden Logistics & Drone Cache",
+      "siteType": "HIDDEN_AMMO_CACHE",
+      "requireTreelineCover": true,
+      "maxSlopeDeg": 10.0,
+      "supplyReward": 1000,
+      "anchorComposition": "{6A8F4C219D3B5E20}Prefabs/Compositions/Ukraine_Posadka_Anchor.et",
+      "targetObjectPrefab": "{2B28A309673B4236}Prefabs/Props/Military/Comms/FieldRadio_01/FieldRadio_01_base.et",
+      "defenderGroups": [
+        "{E552DABF3636C0AD}Prefabs/Groups/INDFOR/FIA/Group_FIA_RifleSquad.et"
+      ]
+    }
+  ]
+}

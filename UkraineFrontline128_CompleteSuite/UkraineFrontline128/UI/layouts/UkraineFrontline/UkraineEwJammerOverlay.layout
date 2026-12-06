@@ -1,0 +1,17 @@
+FrameWidgetClass {
+ Name "UkraineEwJammerOverlayRoot"
+ Slot FrameWidgetSlot "{684A9F2100000030}" {
+  Anchor 0.02 0.88 0.35 0.96
+ }
+ {
+  TextWidgetClass "{684A9F2100000031}" {
+   Name "TxtEwWarning"
+   Text "[!] R-330ZH EW INTERFERENCE — GPS & MAP TELEMETRY DEGRADED"
+   "Font Size" 16
+   Color 0.98 0.72 0.18 1
+   Slot FrameWidgetSlot "{684A9F2100000032}" {
+    Anchor 0 0 1 1
+   }
+  }
+ }
+}

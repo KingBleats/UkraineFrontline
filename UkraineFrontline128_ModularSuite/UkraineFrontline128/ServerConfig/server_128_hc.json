@@ -1,0 +1,30 @@
+{
+  "bindAddress": "0.0.0.0",
+  "bindPort": 2001,
+  "game": {
+    "name": "Ukraine Frontline 128 | Modular PvPvE Hardcore Conflict",
+    "scenarioId": "{59AD59368755F41A}Missions/21_GM_Eden.conf",
+    "maxPlayers": 128,
+    "visible": true,
+    "crossPlatform": true,
+    "supportedPlatforms": ["PLATFORM_PC", "PLATFORM_XBL", "PLATFORM_PSN"],
+    "gameProperties": {
+      "serverMaxViewDistance": 2500,
+      "serverMinGrassDistance": 100,
+      "networkViewDistance": 1500,
+      "disableThirdPerson": true,
+      "fastValidation": true,
+      "battlEye": true
+    },
+    "mods": [
+      {
+        "modId": "64A9E2B18C774011",
+        "name": "Ukraine Frontline 128 - Modular PvPvE Conflict"
+      }
+    ]
+  },
+  "operating": {
+    "lobbyPlayerSynchronise": true,
+    "aiLimit": 140
+  }
+}

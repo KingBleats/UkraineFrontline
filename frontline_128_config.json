@@ -1,0 +1,51 @@
+{
+  "m_iConfigVersion": 2,
+  "m_iMaxPlayers": 128,
+  "m_iMaxConcurrentSites": 6,
+  "m_iGlobalAiCap": 145,
+  "m_fSiteMaintenanceIntervalSec": 25.0,
+  "m_fHarassmentCheckIntervalSec": 35.0,
+  "m_fUavSpottingRadiusMeters": 1250.0,
+  "m_fEwJammerRadiusMeters": 900.0,
+  "m_bEnableWideOpenArsenals": true,
+  "m_bAllowCrossFactionWeaponsInArsenal": true,
+  "m_bEnableAcousticFpvWarning": true,
+  "m_bEnableDynamicFrontlineShift": true,
+  "m_bEnableDynamicWeatherEscalation": true,
+  "m_fSupplyRewardMultiplier": 1.5,
+  "m_aFactions": [
+    {
+      "m_sSlotKey": "BLUFOR",
+      "m_sFactionKey": "US",
+      "m_sDisplayName": "Armed Forces of Ukraine (UAF)",
+      "m_bPlayable": true,
+      "m_bUnlockFullArsenal": true,
+      "m_aHostileToKeys": [
+        "USSR",
+        "FIA"
+      ]
+    },
+    {
+      "m_sSlotKey": "OPFOR",
+      "m_sFactionKey": "USSR",
+      "m_sDisplayName": "Russian Ground Forces (AFRF)",
+      "m_bPlayable": true,
+      "m_bUnlockFullArsenal": true,
+      "m_aHostileToKeys": [
+        "US",
+        "FIA"
+      ]
+    },
+    {
+      "m_sSlotKey": "SEPARATISTS",
+      "m_sFactionKey": "FIA",
+      "m_sDisplayName": "Donbas Separatist Militia (3rd Faction)",
+      "m_bPlayable": false,
+      "m_bUnlockFullArsenal": true,
+      "m_aHostileToKeys": [
+        "US",
+        "USSR"
+      ]
+    }
+  ]
+}

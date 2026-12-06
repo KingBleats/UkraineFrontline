@@ -1,0 +1,16 @@
+GameProject {
+ ID "UkraineFrontline128Fair"
+ GUID "6B8F2E419C0D7721"
+ TITLE "Ukraine Frontline 128 - Modular PvPvE & Fairness-Tuned FPV"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+ }
+}

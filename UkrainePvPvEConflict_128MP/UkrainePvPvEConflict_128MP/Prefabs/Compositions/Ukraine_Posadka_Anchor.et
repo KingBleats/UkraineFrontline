@@ -1,0 +1,42 @@
+GenericEntity {
+ ID "6A8F4C219D3B5E20"
+ components {
+  RplComponent "{6A8F4C219D3B5E21}" {
+   Streamable Disabled
+  }
+  Hierarchy "{6A8F4C219D3B5E22}" {
+  }
+ }
+ coords 0 0 0
+ {
+  GenericEntity Socket_Objective {
+   ID "6A8F4C219D3B5E23"
+   coords 0 0 0
+  }
+  GenericEntity Socket_Bunker_01 {
+   ID "6A8F4C219D3B5E24"
+   coords 6.5 0 4.0
+   angles 0 45 0
+  }
+  GenericEntity Socket_Bunker_02 {
+   ID "6A8F4C219D3B5E25"
+   coords -6.5 0 -4.0
+   angles 0 -135 0
+  }
+  GenericEntity Socket_Wall_01 {
+   ID "6A8F4C219D3B5E26"
+   coords 0 0 9.5
+   angles 0 0 0
+  }
+  GenericEntity Socket_Wall_02 {
+   ID "6A8F4C219D3B5E27"
+   coords 0 0 -9.5
+   angles 0 180 0
+  }
+  GenericEntity Socket_Turret_01 {
+   ID "6A8F4C219D3B5E28"
+   coords 9.0 0 -6.0
+   angles 0 120 0
+  }
+ }
+}

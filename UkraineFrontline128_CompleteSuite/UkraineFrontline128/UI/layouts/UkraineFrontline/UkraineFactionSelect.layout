@@ -1,0 +1,64 @@
+FrameWidgetClass {
+ Name "UkraineFactionSelectRoot"
+ Slot FrameWidgetSlot "{684A9F2100000001}" {
+  Anchor 0 0 1 1
+  OffsetLeft 0
+  OffsetTop 0
+  OffsetRight 0
+  OffsetBottom 0
+ }
+ {
+  ImageWidgetClass "{684A9F2100000002}" {
+   Name "BackdropDim"
+   Color 0.04 0.05 0.06 0.92
+   Slot FrameWidgetSlot "{684A9F2100000003}" {
+    Anchor 0 0 1 1
+   }
+  }
+  TextWidgetClass "{684A9F2100000004}" {
+   Name "TxtHeaderTitle"
+   Text "UKRAINE FRONTLINE 128 // HARDCORE PvPvE DEPLOYMENT TERMINAL"
+   "Font Size" 28
+   Color 0.92 0.88 0.72 1
+   Slot FrameWidgetSlot "{684A9F2100000005}" {
+    Anchor 0.05 0.04 0.95 0.10
+   }
+  }
+  TextWidgetClass "{684A9F2100000006}" {
+   Name "TxtServerStatus"
+   Text "1PP HARDCORE | DYNAMIC FPV DRONE THREAT | ACTIVE EW SPOOFING | HOSTILE 3RD-PARTY FIA"
+   "Font Size" 16
+   Color 0.75 0.78 0.80 1
+   Slot FrameWidgetSlot "{684A9F2100000007}" {
+    Anchor 0.05 0.10 0.95 0.14
+   }
+  }
+  TextWidgetClass "{684A9F2100000008}" {
+   Name "TxtBluforCount"
+   Text "0 OPERATORS"
+   "Font Size" 20
+   Color 0.25 0.62 0.95 1
+   Slot FrameWidgetSlot "{684A9F2100000009}" {
+    Anchor 0.08 0.25 0.34 0.30
+   }
+  }
+  TextWidgetClass "{684A9F2100000010}" {
+   Name "TxtOpforCount"
+   Text "0 OPERATORS"
+   "Font Size" 20
+   Color 0.90 0.28 0.25 1
+   Slot FrameWidgetSlot "{684A9F2100000011}" {
+    Anchor 0.37 0.25 0.63 0.30
+   }
+  }
+  TextWidgetClass "{684A9F2100000012}" {
+   Name "TxtSepCount"
+   Text "AI HOSTILE — 3RD PARTY"
+   "Font Size" 20
+   Color 0.35 0.82 0.45 1
+   Slot FrameWidgetSlot "{684A9F2100000013}" {
+    Anchor 0.66 0.25 0.92 0.30
+   }
+  }
+ }
+}

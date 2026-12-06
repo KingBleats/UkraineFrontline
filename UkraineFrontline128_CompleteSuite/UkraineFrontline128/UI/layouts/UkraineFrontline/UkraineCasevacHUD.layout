@@ -1,0 +1,17 @@
+FrameWidgetClass {
+ Name "UkraineCasevacHudRoot"
+ Slot FrameWidgetSlot "{684A9F2100000020}" {
+  Anchor 0.35 0.02 0.65 0.10
+ }
+ {
+  TextWidgetClass "{684A9F2100000021}" {
+   Name "TxtCasevacBanner"
+   Text "CASEVAC SOS ACTIVE — EXTRACT WOUNDED TO FIELD HOSPITAL"
+   "Font Size" 18
+   Color 0.95 0.35 0.25 1
+   Slot FrameWidgetSlot "{684A9F2100000022}" {
+    Anchor 0 0 1 1
+   }
+  }
+ }
+}

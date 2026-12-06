@@ -1,0 +1,29 @@
+{
+  "m_sConfigVersion": "2.4.0",
+  "m_bEnableWideOpenArsenal": true,
+  "m_bEnforceThreeWayHostility": true,
+  "m_sBluforFactionKey": "UAF",
+  "m_sOpforFactionKey": "AFRF",
+  "m_sSeparatistFactionKey": "FIA",
+  "m_bSeparatistPlayable": false,
+  "m_iHardAiCap128": 145,
+  "m_iLowPopPlayerThreshold": 32,
+  "m_iHighPopPlayerThreshold": 96,
+  "m_iMaxSitesLowPop": 6,
+  "m_iMaxSitesHighPop": 3,
+  "m_fHarassmentIntervalSec": 45.0,
+  "m_fUavSpotRadiusMeters": 1250.0,
+  "m_fEwJammerRadiusMeters": 850.0,
+  "m_fEwMarkerDriftMeters": 240.0,
+  "m_fCasevacBleedoutSec": 480.0,
+  "m_iCasevacSupplyReward": 1400,
+  "m_iIsrBlackBoxSupplyReward": 1100,
+  "m_fIsrDownloadTimeSec": 45.0,
+  "m_sIncomingThreatPrefab": "{922F95F91943F69A}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE.et",
+  "m_sAnchorComposition": "{7A1B2C3D4E5F6071}Prefabs/Compositions/Ukraine_Posadka_Anchor.et",
+  "m_aSeparatistGroupPrefabs": [
+    "{000EE87B6C749312}Prefabs/Groups/INDFOR/Group_FIA_FireTeam.et",
+    "{111EE87B6C749313}Prefabs/Groups/INDFOR/Group_FIA_ATTeam.et",
+    "{222EE87B6C749314}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+  ]
+}

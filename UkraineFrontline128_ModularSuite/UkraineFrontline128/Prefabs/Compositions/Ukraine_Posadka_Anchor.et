@@ -1,0 +1,26 @@
+GenericEntity {
+ ID "64A9E2B100000001"
+ components {
+  Hierarchy "{64A9E2B100000002}" {
+  }
+  RplComponent "{64A9E2B100000003}" {
+  }
+ }
+ {
+  GenericEntity {
+   ID "64A9E2B100000010"
+   Name "Socket_Objective"
+   coords 0 0 0
+  }
+  GenericEntity {
+   ID "64A9E2B100000011"
+   Name "Socket_Cover_01"
+   coords 6 0 4
+  }
+  GenericEntity {
+   ID "64A9E2B100000012"
+   Name "Socket_Cover_02"
+   coords -6 0 -4
+  }
+ }
+}

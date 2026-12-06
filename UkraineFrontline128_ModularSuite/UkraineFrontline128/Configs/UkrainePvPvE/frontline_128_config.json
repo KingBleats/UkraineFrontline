@@ -1,0 +1,35 @@
+{
+  "m_sBluforFactionKey": "US",
+  "m_sOpforFactionKey": "USSR",
+  "m_sThirdFactionKey": "FIA",
+  "m_bThirdFactionPlayable": false,
+  "m_bThirdFactionHostileToAll": true,
+
+  "m_bEnableDroneBases": true,
+  "m_bEnableDroneHarassment": true,
+  "m_bEnableEwJamming": true,
+  "m_bEnableCasevacMissions": true,
+  "m_bEnableIsrCrashMissions": true,
+  "m_bEnableTreelineStrongpoints": true,
+  "m_bEnableWideOpenArsenals": true,
+  "m_bEnableDynamicAiScaling": true,
+  "m_bEnablePersistence": true,
+
+  "m_iMaxServerSlots": 128,
+  "m_iAiHardCap": 140,
+  "m_iMaxActiveGreyZoneSites": 4,
+  "m_fHarassmentIntervalSec": 55.0,
+  "m_fUavSpotRadiusMeters": 1150.0,
+  "m_fEwJammerRadiusMeters": 850.0,
+
+  "m_sOptionalDroneThreatPrefab": "{5B1A9C4D2E8F1023}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE.et",
+  "m_sOptionalDroneNestTargetPrefab": "",
+  "m_sOptionalEwJammerTargetPrefab": "",
+  "m_sOptionalIsrWreckPrefab": "",
+  "m_sOptionalCasualtyCharacterPrefab": "",
+  "m_sAnchorCompositionPrefab": "{A1B2C3D4E5F60789}Prefabs/Compositions/Ukraine_Posadka_Anchor.et",
+
+  "m_aThirdFactionSquadPrefabs": [
+    "{0000000000000000}Prefabs/Groups/INDFOR/Group_FIA_FireTeam.et"
+  ]
+}

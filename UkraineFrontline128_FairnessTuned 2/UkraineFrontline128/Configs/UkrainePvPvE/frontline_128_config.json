@@ -1,0 +1,27 @@
+{
+  "Settings": {
+    "m_bEnableDroneBases": true,
+    "m_bEnableDroneHarassment": true,
+    "m_bEnableEwJamming": true,
+    "m_bEnableCasevacMissions": true,
+    "m_bEnableIsrCrashMissions": true,
+    "m_bEnableTreelineStrongpoints": true,
+    "m_bEnableWideOpenArsenals": true,
+    "m_bEnableDynamicAiScaling": true,
+    "m_sBluforFactionKey": "US",
+    "m_sOpforFactionKey": "USSR",
+    "m_sSeparatistFactionKey": "FIA",
+    "m_bSeparatistPlayable": false,
+    "m_iGlobalAiHardCap": 140,
+    "m_iMaxActiveSites": 4,
+    "m_iMaxConcurrentDrones": 3,
+    "m_fPerPlayerCooldownSec": 240.0,
+    "m_fOpenExposureTriggerSec": 12.0,
+    "m_fBaseSafeZoneRadius": 500.0,
+    "m_fDroneCruiseSpeed": 17.5,
+    "m_fUavSpotRadius": 1100.0,
+    "m_sCustomFpvDronePrefab": "",
+    "m_sCustomEwJammerPrefab": "",
+    "m_sCustomIsrWreckPrefab": ""
+  }
+}

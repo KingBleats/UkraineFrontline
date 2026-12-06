@@ -1,0 +1,22 @@
+GameProject {
+ ID "UkrainePvPvE128Ultimate"
+ GUID "6A993F2184C0D220"
+ TITLE "Ukraine Frontline 128 - Ultimate PvPvE Conflict"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

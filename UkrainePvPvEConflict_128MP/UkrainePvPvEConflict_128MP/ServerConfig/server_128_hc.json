@@ -1,0 +1,64 @@
+{
+  "bindAddress": "0.0.0.0",
+  "bindPort": 2001,
+  "publicAddress": "",
+  "publicPort": 2001,
+  "a2s": {
+    "address": "0.0.0.0",
+    "port": 17777
+  },
+  "rcon": {
+    "address": "127.0.0.1",
+    "port": 19999,
+    "password": "CHANGE_ME_STRONG_PASSWORD",
+    "permission": "admin",
+    "blacklist": [],
+    "whitelist": []
+  },
+  "game": {
+    "name": "[US/EU] UKRAINE WAR | 128 SLOT HC PvPvE | DRONES + FIA SEPARATISTS",
+    "password": "",
+    "passwordAdmin": "CHANGE_ME_ADMIN_PASS",
+    "admins": [],
+    "scenarioId": "{6A8F4C219D3B5E11}Missions/UkrainePvPvE_Everon128.conf",
+    "maxPlayers": 128,
+    "visible": true,
+    "crossPlatform": true,
+    "supportedPlatforms": [
+      "PLATFORM_PC",
+      "PLATFORM_XBL",
+      "PLATFORM_PSN"
+    ],
+    "gameProperties": {
+      "serverMaxViewDistance": 2500,
+      "serverMinGrassDistance": 100,
+      "networkViewDistance": 1500,
+      "disableThirdPerson": true,
+      "fastValidation": true,
+      "battlEye": true,
+      "VONDisableUI": false,
+      "VONDisableDirectSpeechUI": false,
+      "VONCanTransmitCrossFaction": false,
+      "missionHeader": {
+        "m_iPlayerCount": 128,
+        "m_eEditableGameFlags": 6,
+        "m_eDefaultGameFlags": 6
+      }
+    },
+    "mods": [
+      {
+        "modId": "6A8F4C219D3B5E10",
+        "name": "Ukraine PvPvE Hardcore Conflict 128"
+      }
+    ]
+  },
+  "operating": {
+    "lobbyPlayerSync": true,
+    "playerSaveTime": 120,
+    "aiLimit": 140,
+    "slotReservationTimeout": 60,
+    "disableNavmeshStreaming": [],
+    "disableServerShutdown": false,
+    "disableCrashReporter": false
+  }
+}

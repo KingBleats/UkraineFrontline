@@ -1,0 +1,31 @@
+GenericEntity {
+ ID "7A1B2C3D4E5F6071"
+ Name "Ukraine_Posadka_Anchor"
+ {
+  GenericEntity {
+   ID "7A1B2C3D4E5F6072"
+   Name "Socket_Objective"
+   coords 0 0 0
+  }
+  GenericEntity {
+   ID "7A1B2C3D4E5F6073"
+   Name "Socket_Dugout_01"
+   coords -7.5 0 4.0
+  }
+  GenericEntity {
+   ID "7A1B2C3D4E5F6074"
+   Name "Socket_Dugout_02"
+   coords 7.5 0 -4.0
+  }
+  GenericEntity {
+   ID "7A1B2C3D4E5F6075"
+   Name "Socket_OverheadNetting_01"
+   coords 0 0 3.5
+  }
+  GenericEntity {
+   ID "7A1B2C3D4E5F6076"
+   Name "Socket_AtMinefield_01"
+   coords 0 0 14.0
+  }
+ }
+}

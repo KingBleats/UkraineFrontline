@@ -1,0 +1,43 @@
+{
+  "bindAddress": "0.0.0.0",
+  "bindPort": 2001,
+  "publicAddress": "",
+  "publicPort": 2001,
+  "a2s": {
+    "address": "0.0.0.0",
+    "port": 17777
+  },
+  "game": {
+    "name": "[HC PvPvE] Ukraine Frontline 128 | Drones | EW | Separatists | Open Arsenal",
+    "password": "",
+    "passwordAdmin": "CHANGE_ME_ADMIN_PASS",
+    "admins": [],
+    "scenarioId": "{9F2184C0D2201101}Missions/UkrainePvPvE_Everon128.conf",
+    "maxPlayers": 128,
+    "visible": true,
+    "crossPlatform": true,
+    "supportedPlatforms": [
+      "PLATFORM_PC",
+      "PLATFORM_XBL",
+      "PLATFORM_PSN"
+    ],
+    "gameProperties": {
+      "serverMaxViewDistance": 2500,
+      "serverMinGrassDistance": 100,
+      "networkViewDistance": 1500,
+      "disableThirdPerson": true,
+      "fastValidation": true,
+      "battlEye": true,
+      "VONDisableUI": false,
+      "VONDisableDirectSpeechUI": false,
+      "VONCanTransmitCrossFaction": true
+    },
+    "mods": []
+  },
+  "operating": {
+    "lobbyPlayerSync": true,
+    "playerSaveTime": 120,
+    "aiLimit": 145,
+    "slotReservationTimeout": 60
+  }
+}

@@ -1,0 +1,35 @@
+GenericEntity {
+ ID "7B4E2190A8C31101"
+ Name "Ukraine_Posadka_Anchor"
+ {
+  GenericEntity {
+   ID "7B4E2190A8C31102"
+   Name "Socket_Objective"
+   coords 0 0 0
+  }
+  GenericEntity {
+   ID "7B4E2190A8C31103"
+   Name "Socket_Bunker_North"
+   coords 0 0 8
+   angleY 180
+  }
+  GenericEntity {
+   ID "7B4E2190A8C31104"
+   Name "Socket_Bunker_South"
+   coords 0 0 -8
+   angleY 0
+  }
+  GenericEntity {
+   ID "7B4E2190A8C31105"
+   Name "Socket_Turret_East"
+   coords 10 0 0
+   angleY -90
+  }
+  GenericEntity {
+   ID "7B4E2190A8C31106"
+   Name "Socket_Turret_West"
+   coords -10 0 0
+   angleY 90
+  }
+ }
+}

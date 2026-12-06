@@ -1,0 +1,58 @@
+{
+  "bindAddress": "0.0.0.0",
+  "bindPort": 2001,
+  "publicAddress": "",
+  "publicPort": 2001,
+  "a2s": {
+    "address": "0.0.0.0",
+    "port": 17777
+  },
+  "game": {
+    "name": "UKRAINE FRONTLINE 128 | BAKHMUT SECTOR | HARDCORE PvPvE | DRONES & CASEVAC",
+    "password": "",
+    "passwordAdmin": "CHANGE_ME_ADMIN_PASS",
+    "admins": [],
+    "scenarioId": "{6F8A21D490C34E11}Missions/Bakhmut_Frontline128_PvPvE.conf",
+    "maxPlayers": 128,
+    "visible": true,
+    "crossPlatform": true,
+    "supportedPlatforms": [
+      "PLATFORM_PC",
+      "PLATFORM_XBL",
+      "PLATFORM_PSN"
+    ],
+    "gameProperties": {
+      "serverMaxViewDistance": 2200,
+      "serverMinGrassDistance": 100,
+      "networkViewDistance": 1600,
+      "disableThirdPerson": true,
+      "fastValidation": true,
+      "battlEye": true,
+      "VONDisableUI": false,
+      "VONDisableDirectSpeechUI": false,
+      "VONCanTransmitCrossFaction": true
+    },
+    "mods": [
+      {
+        "modId": "65F173E7EA1B5A98",
+        "name": "Bakhmut City",
+        "version": ""
+      },
+      {
+        "modId": "6F8A21D490C34E11",
+        "name": "Ukraine Frontline 128 - Bakhmut Sector PvPvE",
+        "version": ""
+      }
+    ]
+  },
+  "operating": {
+    "lobbyPlayerSync": true,
+    "playerSaveTime": 120,
+    "aiLimit": 140,
+    "slotReservationTimeout": 60,
+    "disableServerShutdown": false,
+    "disableCrashReporter": false,
+    "disableNavmeshStreaming": [],
+    "freezeCheckTimeout": 15
+  }
+}

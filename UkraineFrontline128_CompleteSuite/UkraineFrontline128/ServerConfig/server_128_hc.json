@@ -1,0 +1,39 @@
+{
+  "bindAddress": "0.0.0.0",
+  "bindPort": 2001,
+  "publicAddress": "",
+  "publicPort": 2001,
+  "a2s": {
+    "address": "0.0.0.0",
+    "port": 17777
+  },
+  "game": {
+    "name": "[HC 1PP] UKRAINE FRONTLINE 128 | PvPvE Conflict | FPV Drones | CASEVAC | Separatists",
+    "password": "",
+    "passwordAdmin": "CHANGE_ME_STRONG_ADMIN_PASS",
+    "admins": [],
+    "scenarioId": "{684A9F210C4E7B12}Missions/UkraineFrontline128_Everon.conf",
+    "maxPlayers": 128,
+    "visible": true,
+    "crossPlatform": true,
+    "supportedPlatforms": ["PLATFORM_PC", "PLATFORM_XBL", "PLATFORM_PSN"],
+    "gameProperties": {
+      "serverMaxViewDistance": 2500,
+      "serverMinGrassDistance": 100,
+      "networkViewDistance": 1800,
+      "disableThirdPerson": true,
+      "fastValidation": true,
+      "battlEye": true,
+      "VONDisableUI": false,
+      "VONDisableDirectSpeechUI": false,
+      "VONCanTransmitCrossFaction": true
+    },
+    "mods": []
+  },
+  "operating": {
+    "lobbyPlayerSynchronise": true,
+    "playerSaveTime": 120,
+    "aiLimit": 145,
+    "slotReservationTimeout": 60
+  }
+}

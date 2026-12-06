@@ -1,0 +1,194 @@
+FrameWidgetClass {
+ Name "RootFrame"
+ components {
+  SCR_UkraineAdminParamMenu "{64A9E2B199001122}" {
+  }
+ }
+ Slot FrameWidgetSlot {
+  Anchor 0 0 1 1
+ }
+ {
+  PanelWidgetClass {
+   Name "Backdrop"
+   Color 0.04 0.05 0.06 0.90
+   Slot FrameWidgetSlot {
+    Anchor 0.08 0.06 0.92 0.94
+   }
+   {
+    TextWidgetClass {
+     Name "HeaderTitle"
+     Text "FRONTLINE DEPLOYMENT & MODULAR ADMIN PARAMETER BOX"
+     "Font Size" 22
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.02 0.85 0.08
+     }
+    }
+    ButtonWidgetClass {
+     Name "Btn_Close"
+     Slot FrameWidgetSlot {
+      Anchor 0.88 0.02 0.97 0.08
+     }
+     {
+      TextWidgetClass {
+       Name "Txt_Close"
+       Text "CLOSE [X]"
+      }
+     }
+    }
+    ButtonWidgetClass {
+     Name "Btn_JoinBlufor"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.10 0.33 0.22
+     }
+     {
+      TextWidgetClass {
+       Name "Txt_Blufor"
+       Text "DEPLOY BLUFOR"
+      }
+     }
+    }
+    ButtonWidgetClass {
+     Name "Btn_JoinOpfor"
+     Slot FrameWidgetSlot {
+      Anchor 0.35 0.10 0.65 0.22
+     }
+     {
+      TextWidgetClass {
+       Name "Txt_Opfor"
+       Text "DEPLOY OPFOR"
+      }
+     }
+    }
+    ButtonWidgetClass {
+     Name "Btn_JoinThird"
+     Slot FrameWidgetSlot {
+      Anchor 0.67 0.10 0.97 0.22
+     }
+     {
+      TextWidgetClass {
+       Name "Txt_Third"
+       Text "DEPLOY 3RD FACTION"
+      }
+     }
+    }
+    CheckBoxWidgetClass {
+     Name "Chk_DroneBases"
+     Text "Enable Drone / UAV Bases"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.26 0.48 0.31
+     }
+    }
+    CheckBoxWidgetClass {
+     Name "Chk_DroneHarass"
+     Text "Enable Open-Field Drone/Mortar Harassment"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.32 0.48 0.37
+     }
+    }
+    CheckBoxWidgetClass {
+     Name "Chk_EwJamming"
+     Text "Enable EW Jammer Stations"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.38 0.48 0.43
+     }
+    }
+    CheckBoxWidgetClass {
+     Name "Chk_Casevac"
+     Text "Enable CASEVAC Wounded Evac Missions"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.44 0.48 0.49
+     }
+    }
+    CheckBoxWidgetClass {
+     Name "Chk_IsrCrash"
+     Text "Enable Downed ISR Drone Recovery"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.50 0.48 0.55
+     }
+    }
+    CheckBoxWidgetClass {
+     Name "Chk_Treeline"
+     Text "Enable Separatist Treeline Strongpoints"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.56 0.48 0.61
+     }
+    }
+    CheckBoxWidgetClass {
+     Name "Chk_WideArsenal"
+     Text "Enable Wide-Open Rankless Arsenals"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.62 0.48 0.67
+     }
+    }
+    CheckBoxWidgetClass {
+     Name "Chk_AiScaling"
+     Text "Enable 128-Player Dynamic AI Scaling"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.68 0.48 0.73
+     }
+    }
+    CheckBoxWidgetClass {
+     Name "Chk_ThirdPlayable"
+     Text "Allow Players to Join 3rd Faction (3-Way PvPvE)"
+     Slot FrameWidgetSlot {
+      Anchor 0.03 0.74 0.48 0.79
+     }
+    }
+    EditBoxWidgetClass {
+     Name "Edit_BluforKey"
+     Text "US"
+     Slot FrameWidgetSlot {
+      Anchor 0.52 0.26 0.97 0.32
+     }
+    }
+    EditBoxWidgetClass {
+     Name "Edit_OpforKey"
+     Text "USSR"
+     Slot FrameWidgetSlot {
+      Anchor 0.52 0.34 0.97 0.40
+     }
+    }
+    EditBoxWidgetClass {
+     Name "Edit_ThirdKey"
+     Text "FIA"
+     Slot FrameWidgetSlot {
+      Anchor 0.52 0.42 0.97 0.48
+     }
+    }
+    EditBoxWidgetClass {
+     Name "Edit_AiCap"
+     Text "140"
+     Slot FrameWidgetSlot {
+      Anchor 0.52 0.50 0.73 0.56
+     }
+    }
+    EditBoxWidgetClass {
+     Name "Edit_MaxSites"
+     Text "4"
+     Slot FrameWidgetSlot {
+      Anchor 0.76 0.50 0.97 0.56
+     }
+    }
+    EditBoxWidgetClass {
+     Name "Edit_OptionalDroneGuid"
+     Text ""
+     Slot FrameWidgetSlot {
+      Anchor 0.52 0.58 0.97 0.64
+     }
+    }
+    ButtonWidgetClass {
+     Name "Btn_SaveParams"
+     Slot FrameWidgetSlot {
+      Anchor 0.52 0.72 0.97 0.82
+     }
+     {
+      TextWidgetClass {
+       Name "Txt_Save"
+       Text "APPLY & SAVE ADMIN PARAMETERS"
+      }
+     }
+    }
+   }
+  }
+ }
+}

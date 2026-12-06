@@ -1,0 +1,27 @@
+{
+  "m_sConfigVersion": "2.0-MinimalAdmin",
+  "m_sBluforFactionKey": "US",
+  "m_sBluforDisplayName": "BLUFOR // UKRAINE (UAF)",
+  "m_sOpforFactionKey": "USSR",
+  "m_sOpforDisplayName": "OPFOR // RUSSIA (AFRF)",
+  "m_sSeparatistFactionKey": "FIA",
+  "m_sSeparatistDisplayName": "3RD FORCE // SEPARATISTS",
+  "m_bThirdFactionPlayable": false,
+  "m_bEnableDroneHarassment": true,
+  "m_bEnableCasevacMissions": true,
+  "m_bEnableEwJamming": true,
+  "m_bEnableWideOpenArsenal": true,
+  "m_iGlobalAiHardCap": 135,
+  "m_iMaxActiveGreyZoneSites": 4,
+  "m_fHarassmentIntervalSec": 45.0,
+  "m_fUavSpotRadiusMeters": 1150.0,
+  "m_fEwJamRadiusMeters": 850.0,
+  "m_sIncomingDroneOrMortarPrefab": "{5A1B2C3D4E5F6071}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE.et",
+  "m_sAnchorCompositionPrefab": "{7B8C9D0E1F2A3B4C}Prefabs/Compositions/Ukraine_Posadka_Anchor.et",
+  "m_sObjectiveTargetPrefab": "{3C4D5E6F7A8B9C0D}Prefabs/Props/Military/Comms/FieldRadio_01.et",
+  "m_sCasevacCasualtyPrefab": "{2B3C4D5E6F7A8B9C}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Rifleman.et",
+  "m_aSeparatistSquadPrefabs": [
+    "{1A2B3C4D5E6F7A8B}Prefabs/Groups/INDFOR/Group_FIA_FireTeam.et",
+    "{9F8E7D6C5B4A3F2E}Prefabs/Groups/INDFOR/Group_FIA_ATTeam.et"
+  ]
+}
