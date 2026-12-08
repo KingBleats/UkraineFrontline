@@ -1,0 +1,22 @@
+{
+  "autoDetectModPrefabs": true,
+  "droneCandidates": {
+    "fpvDrones": [
+      "{YOUR_MOD_1_GUID}Prefabs/Vehicles/Drones/FPV_Drone_01.et",
+      "{YOUR_MOD_2_GUID}Prefabs/Vehicles/Drones/Kamikaze_Quad.et"
+    ],
+    "reconDrones": [
+      "{YOUR_MOD_1_GUID}Prefabs/Vehicles/Drones/Recon_Drone_01.et"
+    ],
+    "droneControllers": [
+      "{YOUR_MOD_1_GUID}Prefabs/Items/Electronics/FPV_Controller.et"
+    ]
+  },
+  "arsenalCandidates": {
+    "dronesAndGear": [
+      "{YOUR_MOD_1_GUID}Prefabs/Vehicles/Drones/FPV_Drone_01.et",
+      "{YOUR_MOD_1_GUID}Prefabs/Vehicles/Drones/Recon_Drone_01.et",
+      "{YOUR_MOD_1_GUID}Prefabs/Items/Electronics/FPV_Controller.et"
+    ]
+  }
+}
