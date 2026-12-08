@@ -27,12 +27,6 @@ A 128-player, server-authoritative hardcore PvPvE Conflict addon package for Arm
 - JSON-based runtime configuration
 - Dedicated-server configuration examples
 - Python utility for discovering compatible mod prefabs
-
-## Language Composition
-
-- C: 99.1%
-- Python: 0.9%
-
 The C scripts implement the Enfusion gameplay systems, while Python provides prefab discovery utilities.
 
 ## Gameplay Features
